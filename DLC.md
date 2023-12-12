@@ -42,29 +42,6 @@ follows the mouse
 ![btn sketch 7jpeg](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/78d15dfd-76f3-48d8-bf02-8eeb12e83cfe)
 
 
-# Bouwen
-
-### button 1
-
-![button 1](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/4634a078-ff94-4328-9038-e188c82ba792)
-
-### button 2
-
-![button 2](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/26534e1f-91a1-4d9e-86e8-5c94a89bdd7d)
-
-### button 3
-![button 3](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/86173e0a-fabf-42d2-b7b1-d648ccdbcbd3)
-
-### button 4
-
-![button 5](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/58f4f592-241a-4982-a98f-629f7c6c4f73)
-### button 5
-![button 4](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/ba2f7134-f3f1-42f8-a723-40e2c484451c)
-
-### button 6
-
-### button 7
-![button 6](https://github.com/christoph3r3w/fix-the-flow-ui-events/assets/144007933/e253ca49-8fbf-405a-8c17-28fb86d68e7a)
 
 
 
